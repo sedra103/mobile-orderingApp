@@ -1,0 +1,232 @@
+body {
+    margin: 0;
+    font-family: "Smythe", sans-serif;
+} 
+
+main{
+    position: relative;
+
+}
+
+header{
+    background-image: url('images/header.jpg');
+    background-size:cover;
+    background-position: 60% center;
+    padding: 50px;
+    height: 167px;
+}
+
+header h1{
+    font-size: 39px;
+    font-weight: 400;
+    color: #FFFFFF;
+}
+
+header p{
+    text-align:left;
+    margin: 0;
+    padding: 0;
+    font-size: 22px;
+    color: #FFFFFF;
+}
+
+#menu {
+    margin: 20px;
+    background-color: #f8f8f8;
+    padding: 10px 20px;
+    border-bottom: 1px solid #DEDEDE;
+    z-index: 0;
+}   
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items:start;
+}
+
+
+.menu-item h1 {
+    font-size: 78px;
+}
+
+.menu-item h2 {
+    font-size: 28px;
+    color: #000000;
+}
+
+.description {
+    font-size: 16px;
+    color: #8B8B8B;
+}
+
+.price {
+    font-size: 20px;
+    color: #000000;
+    float:inline-start;
+    margin:0;
+}
+
+
+.add-to-cart {
+    border: 1.5px solid #DEDEDE;
+    color: #3C3C3C;
+    cursor: pointer;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    background-color: #FFFFFF;
+    align-self: center;
+    font-size: 32px;
+    font-weight:lighter;
+    font-family: inter;
+}
+
+.pre-checkout {
+    margin: 20px;
+    padding: 20px;
+}
+
+.pre-checkout h1,p {
+    text-align: center;
+    font-size: 28px;
+    color: #000000;
+}
+
+.order-items{
+    display: flex;;
+    align-items: center;
+}
+
+
+.order-items .price{
+    margin-left: auto;
+}
+
+.remove-item {
+    padding: 10px;
+    border: none;
+    color: #BBBBBB;
+    cursor: pointer;
+    background-color: #FFFFFF;
+    font-size: 12px;
+    font-family: verdana;
+}
+
+.checkout {
+    margin: 20px;
+    padding: 20px;
+    width: 90%;
+    background-color: #16DB99;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 3px;
+    font-size: 16px;
+    font-family: verdana;
+    font-weight: bold;
+}
+
+.payment-panel{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-shadow: 5.19px 5.19px 255.44px 0px rgba(0, 0, 0, 0.5);
+    background-color: rgba(255, 255, 255, 1);
+    text-align: center;
+    border: 1.3px solid rgba(117, 117, 117, 1);
+    border-radius: 3px;
+    position: absolute;
+    padding: 30px;
+    top: 200px;
+    left: 100px;
+    z-index: 1;
+    display: none;
+}
+
+.payment-panel input{
+    width: 80%;
+    padding: 15px;
+    margin: 5px;
+    color: rgba(117, 117, 117, 1);
+}
+
+.message{
+    background-color: rgba(236, 253, 245, 1);
+    width: 80%;
+    margin: auto;
+    padding: 10px;
+    border-radius: 3px;
+}
+
+.message p{
+    color: rgba(6, 95, 70, 1);
+}
+
+.feedback-form{
+    padding: 10px;
+    color: rgba(6, 95, 70, 1);
+}
+
+#feedback-form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: nowrap;
+}
+
+#feedback-form h2{
+    margin: 0;
+    white-space: nowrap;
+}
+
+.rating{
+    margin-bottom: 0px;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+}
+
+.rating input {
+  display: none;
+}
+
+.rating label {
+  font-size: 24px;
+  cursor: pointer;
+  color: #BBBBBB;
+
+}
+
+.rating label:hover,
+.rating label:hover ~ label { /* reason why the stars are in reverse order in the html */
+  color: orange;
+}
+
+.rating input:checked ~ label {
+  color: orange;
+}
+
+.submit-btn {
+  color: rgba(6, 95, 70, 1);;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.open{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hidden{
+    display: none;
+}
+
+.discounted{
+    text-decoration: line-through solid 2px #cc0000;
+}
+
+.discountPrice{
+    font-size: 20px;
+    color: #cc0000;
+    margin: 0;
+}
